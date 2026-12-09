@@ -65,12 +65,11 @@ export default function FallRecapPage() {
               the next agenda or weekly member update.
             </p>
             <p>
-              We used our recruitment CRM to track candidates from the start,
-              all in one place. That gave our recruitment chair a system he
-              could teach his committee to use. The first version was a lot to
-              take in, so I asked for a one-page map we could share in GroupMe.
-              I wanted everyone to see who owned each follow-up and what they
-              needed to do next.
+              I built an Excel prototype while we were figuring out how to
+              track candidates and assign follow-ups. We ended up using
+              ChapterBuilder to manage recruitment. I also asked for a one-page
+              map we could share in GroupMe so everyone could see who owned
+              each follow-up and what needed to happen next.
             </p>
             <p>
               Our officers, members, and advisors made the decisions and
